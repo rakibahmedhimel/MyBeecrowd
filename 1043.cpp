@@ -1,0 +1,19 @@
+#include<bits/stdc++.h>
+using namespace std;
+int main()
+{
+    double a, b, c;
+    cin>>a>>b>>c;
+    cout<<fixed;
+    cout<<setprecision(1);
+
+    if(a+b>c && a+c>b && b+c>a)
+    {
+        cout<<"Perimetro = "<<a+b+c<<endl;
+    }
+
+    else
+    cout<<"Area = "<<(a+b)/2.0 *c<<endl;
+
+    return 0;
+}
